@@ -1,0 +1,1191 @@
+{
+  "crops": {
+    "wheat": {
+      "name": "Wheat",
+      "season": "rabi",
+      "months": ["october", "november", "december", "january", "february", "march"],
+      "soil_types": ["loamy", "clay loam", "alluvial"],
+      "growth_duration": "120-150 days",
+      "water_requirement": "moderate",
+      "common_pests": ["aphids", "armyworms", "wheat_stem_fly", "termites"],
+      "common_diseases": ["rust", "powdery_mildew", "blight", "smut"],
+      "fertilizer_schedule": {
+        "basal": ["DAP", "potash"],
+        "top_dressing": ["urea"]
+      },
+      "yield_per_acre": "15-25 quintals",
+      "tips": "Irrigate at tillering, jointing, and grain filling stages."
+    },
+    "rice": {
+      "name": "Rice",
+      "season": "kharif",
+      "months": ["june", "july", "august", "september", "october"],
+      "soil_types": ["clay", "clay loam", "waterlogged"],
+      "growth_duration": "90-150 days",
+      "water_requirement": "high",
+      "common_pests": ["stem_borers", "brown_planthopper", "leaf_folder", "gall_midge"],
+      "common_diseases": ["blast", "blight", "sheath_rot", "false_smut"],
+      "fertilizer_schedule": {
+        "basal": ["DAP", "potash"],
+        "top_dressing": ["urea", "zinc_sulfate"]
+      },
+      "yield_per_acre": "20-40 quintals",
+      "tips": "Maintain 2-3 cm water during tillering. Use certified seeds."
+    },
+    "maize": {
+      "name": "Maize",
+      "season": "kharif",
+      "months": ["june", "july", "august", "september"],
+      "soil_types": ["loamy", "sandy loam", "well-drained"],
+      "growth_duration": "90-120 days",
+      "water_requirement": "moderate",
+      "common_pests": ["fall_armyworm", "stem_borers", "aphids", "rootworms"],
+      "common_diseases": ["leaf_spot", "rust", "blight", "stalk_rot"],
+      "fertilizer_schedule": {
+        "basal": ["DAP", "potash"],
+        "top_dressing": ["urea"]
+      },
+      "yield_per_acre": "20-35 quintals",
+      "tips": "Thin seedlings to 25 cm spacing. Irrigate at silking stage."
+    },
+    "mustard": {
+      "name": "Mustard",
+      "season": "rabi",
+      "months": ["october", "november", "december", "january", "february"],
+      "soil_types": ["sandy loam", "loamy", "well-drained"],
+      "growth_duration": "90-120 days",
+      "water_requirement": "low",
+      "common_pests": ["aphids", "sawfly", "leaf_miner", "white_fly"],
+      "common_diseases": ["white_rust", "powdery_mildew", "alternaria_blight", "downy_mildew"],
+      "fertilizer_schedule": {
+        "basal": ["DAP", "potash", "sulfur"],
+        "top_dressing": ["urea"]
+      },
+      "yield_per_acre": "6-10 quintals",
+      "tips": "Sulfur application improves oil content. Irrigate at flowering stage."
+    },
+    "cotton": {
+      "name": "Cotton",
+      "season": "kharif",
+      "months": ["april", "may", "june", "july", "august", "september", "october"],
+      "soil_types": ["black soil", "loamy", "well-drained"],
+      "growth_duration": "150-180 days",
+      "water_requirement": "moderate",
+      "common_pests": ["bollworm", "aphids", "whitefly", "thrips", "jassids"],
+      "common_diseases": ["leaf_curl", "wilt", "blight", "leaf_spot"],
+      "fertilizer_schedule": {
+        "basal": ["DAP", "potash"],
+        "top_dressing": ["urea"]
+      },
+      "yield_per_acre": "8-15 quintals",
+      "tips": "Use Bt cotton varieties. Monitor for pink bollworm regularly."
+    },
+    "sugarcane": {
+      "name": "Sugarcane",
+      "season": "kharif",
+      "months": ["february", "march", "april", "october", "november"],
+      "soil_types": ["loamy", "clay loam", "alluvial"],
+      "growth_duration": "270-365 days",
+      "water_requirement": "high",
+      "common_pests": ["top_shoot_borer", "stem_borer", "pyrilla", "scales"],
+      "common_diseases": ["red_rot", "wilt", "smut", "grassy_shoot"],
+      "fertilizer_schedule": {
+        "basal": ["DAP", "potash"],
+        "top_dressing": ["urea"]
+      },
+      "yield_per_acre": "200-350 quintals",
+      "tips": "Trash mulching conserves moisture and controls weeds."
+    },
+    "soybean": {
+      "name": "Soybean",
+      "season": "kharif",
+      "months": ["june", "july", "august", "september", "october"],
+      "soil_types": ["loamy", "clay loam", "well-drained"],
+      "growth_duration": "90-120 days",
+      "water_requirement": "moderate",
+      "common_pests": ["stem_fly", "girdle_beetle", "aphids", "whitefly"],
+      "common_diseases": ["rust", "blight", "root_rot", "yellow_mosaic"],
+      "fertilizer_schedule": {
+        "basal": ["DAP", "potash", "sulfur"],
+        "top_dressing": ["urea"]
+      },
+      "yield_per_acre": "10-18 quintals",
+      "tips": "Rhizobium seed treatment fixes nitrogen naturally."
+    },
+    "groundnut": {
+      "name": "Groundnut",
+      "season": "kharif",
+      "months": ["june", "july", "august", "september"],
+      "soil_types": ["sandy loam", "loamy", "well-drained"],
+      "growth_duration": "90-130 days",
+      "water_requirement": "moderate",
+      "common_pests": ["thrips", "aphids", "leaf_miner", "jassids"],
+      "common_diseases": ["tikka_leaf_spot", "rust", "stem_rot", "collar_rot"],
+      "fertilizer_schedule": {
+        "basal": ["DAP", "potash", "gypsum"],
+        "top_dressing": ["urea"]
+      },
+      "yield_per_acre": "8-16 quintals",
+      "tips": "Apply gypsum at pegging stage for good pod filling."
+    },
+    "barley": {
+      "name": "Barley",
+      "season": "rabi",
+      "months": ["october", "november", "december", "january", "february"],
+      "soil_types": ["sandy loam", "loamy", "saline tolerant"],
+      "growth_duration": "90-120 days",
+      "water_requirement": "low",
+      "common_pests": ["aphids", "armyworms", "termites"],
+      "common_diseases": ["powdery_mildew", "rust", "smut", "blight"],
+      "fertilizer_schedule": {
+        "basal": ["DAP", "potash"],
+        "top_dressing": ["urea"]
+      },
+      "yield_per_acre": "12-20 quintals",
+      "tips": "Tolerates salt stress. Good for low-rainfall areas."
+    },
+    "lentil": {
+      "name": "Lentil (Masoor)",
+      "season": "rabi",
+      "months": ["october", "november", "december", "january", "february", "march"],
+      "soil_types": ["loamy", "clay loam", "well-drained"],
+      "growth_duration": "100-120 days",
+      "water_requirement": "low",
+      "common_pests": ["aphids", "pod_borer", "thrips"],
+      "common_diseases": ["rust", "wilt", "stemphylium_blight"],
+      "fertilizer_schedule": {
+        "basal": ["DAP", "potash"],
+        "top_dressing": []
+      },
+      "yield_per_acre": "5-10 quintals",
+      "tips": "Rhizobium inoculation improves nitrogen fixation."
+    },
+    "chickpea": {
+      "name": "Chickpea (Gram)",
+      "season": "rabi",
+      "months": ["october", "november", "december", "january", "february"],
+      "soil_types": ["sandy loam", "loamy", "well-drained"],
+      "growth_duration": "90-120 days",
+      "water_requirement": "low",
+      "common_pests": ["pod_borer", "cutworms", "aphids"],
+      "common_diseases": ["wilt", "blight", "root_rot", "dry_root_rot"],
+      "fertilizer_schedule": {
+        "basal": ["DAP", "potash"],
+        "top_dressing": []
+      },
+      "yield_per_acre": "6-12 quintals",
+      "tips": "Avoid waterlogging. Use resistant varieties against wilt."
+    },
+    "pigeon_pea": {
+      "name": "Pigeon Pea (Arhar/Tur)",
+      "season": "kharif",
+      "months": ["june", "july", "august", "september", "october", "november"],
+      "soil_types": ["loamy", "sandy loam", "well-drained"],
+      "growth_duration": "150-180 days",
+      "water_requirement": "low",
+      "common_pests": ["pod_borer", "blister_beetle", "aphids"],
+      "common_diseases": ["wilt", "sterility_mosaic", "leaf_spot"],
+      "fertilizer_schedule": {
+        "basal": ["DAP", "potash"],
+        "top_dressing": []
+      },
+      "yield_per_acre": "6-14 quintals",
+      "tips": "Intercrop with sorghum or maize for better yield."
+    },
+    "potato": {
+      "name": "Potato",
+      "season": "rabi",
+      "months": ["october", "november", "december", "january", "february"],
+      "soil_types": ["sandy loam", "loamy", "well-drained"],
+      "growth_duration": "75-120 days",
+      "water_requirement": "moderate",
+      "common_pests": ["aphids", "cutworms", "white_grubs", "tuber_moth"],
+      "common_diseases": ["late_blight", "early_blight", "wilt", "black_scurf"],
+      "fertilizer_schedule": {
+        "basal": ["DAP", "potash", "urea"],
+        "top_dressing": ["urea"]
+      },
+      "yield_per_acre": "80-150 quintals",
+      "tips": "Use certified disease-free seed tubers. Ridge and furrow planting helps."
+    },
+    "tomato": {
+      "name": "Tomato",
+      "season": "kharif",
+      "months": ["june", "july", "august", "september", "october", "november"],
+      "soil_types": ["loamy", "sandy loam", "well-drained"],
+      "growth_duration": "60-90 days",
+      "water_requirement": "moderate",
+      "common_pests": ["whitefly", "aphids", "fruit_borer", "mites"],
+      "common_diseases": ["early_blight", "late_blight", "leaf_curl", "wilt"],
+      "fertilizer_schedule": {
+        "basal": ["DAP", "potash"],
+        "top_dressing": ["urea", "calcium_nitrate"]
+      },
+      "yield_per_acre": "80-200 quintals",
+      "tips": "Stake plants for support. Mulching reduces soil-borne diseases."
+    },
+    "onion": {
+      "name": "Onion",
+      "season": "rabi",
+      "months": ["october", "november", "december", "january", "february", "march"],
+      "soil_types": ["loamy", "sandy loam", "well-drained"],
+      "growth_duration": "100-130 days",
+      "water_requirement": "moderate",
+      "common_pests": ["thrips", "mites", "leaf_miner"],
+      "common_diseases": ["purple_blotch", "damping_off", "basal_rot", "anthracnose"],
+      "fertilizer_schedule": {
+        "basal": ["DAP", "potash", "sulfur"],
+        "top_dressing": ["urea"]
+      },
+      "yield_per_acre": "80-120 quintals",
+      "tips": "Stop irrigation 2 weeks before harvest for bulb curing."
+    },
+    "garlic": {
+      "name": "Garlic",
+      "season": "rabi",
+      "months": ["october", "november", "december", "january"],
+      "soil_types": ["loamy", "sandy loam", "well-drained"],
+      "growth_duration": "120-150 days",
+      "water_requirement": "moderate",
+      "common_pests": ["thrips", "mites"],
+      "common_diseases": ["purple_blotch", "basal_rot", "rust"],
+      "fertilizer_schedule": {
+        "basal": ["DAP", "potash", "sulfur"],
+        "top_dressing": ["urea"]
+      },
+      "yield_per_acre": "40-80 quintals",
+      "tips": "Plant cloves with tip pointing upward. Sulfur improves pungency."
+    },
+    "brinjal": {
+      "name": "Brinjal (Eggplant)",
+      "season": "kharif",
+      "months": ["june", "july", "august", "september", "october"],
+      "soil_types": ["loamy", "sandy loam", "well-drained"],
+      "growth_duration": "120-150 days",
+      "water_requirement": "moderate",
+      "common_pests": ["shoot_and_fruit_borer", "aphids", "whitefly", "mites"],
+      "common_diseases": ["little_leaf", "wilt", "damping_off", "leaf_spot"],
+      "fertilizer_schedule": {
+        "basal": ["DAP", "potash"],
+        "top_dressing": ["urea"]
+      },
+      "yield_per_acre": "80-150 quintals",
+      "tips": "Pheromone traps help control shoot and fruit borer."
+    },
+    "cabbage": {
+      "name": "Cabbage",
+      "season": "rabi",
+      "months": ["october", "november", "december", "january", "february"],
+      "soil_types": ["loamy", "clay loam", "well-drained"],
+      "growth_duration": "90-120 days",
+      "water_requirement": "moderate",
+      "common_pests": ["diamond_back_moth", "aphids", "cabbage_borer", "cutworms"],
+      "common_diseases": ["black_rot", "club_root", "damping_off"],
+      "fertilizer_schedule": {
+        "basal": ["DAP", "potash"],
+        "top_dressing": ["urea"]
+      },
+      "yield_per_acre": "150-200 quintals",
+      "tips": "Boron application prevents hollow stem. Crop rotation prevents club root."
+    },
+    "cauliflower": {
+      "name": "Cauliflower",
+      "season": "rabi",
+      "months": ["september", "october", "november", "december", "january"],
+      "soil_types": ["loamy", "clay loam", "well-drained"],
+      "growth_duration": "60-120 days",
+      "water_requirement": "moderate",
+      "common_pests": ["diamond_back_moth", "aphids", "cabbage_borer"],
+      "common_diseases": ["black_rot", "downy_mildew", "club_root"],
+      "fertilizer_schedule": {
+        "basal": ["DAP", "potash", "boron"],
+        "top_dressing": ["urea"]
+      },
+      "yield_per_acre": "100-150 quintals",
+      "tips": "Tie leaves over curd for blanching (white color). Boron prevents browning."
+    },
+    "spinach": {
+      "name": "Spinach",
+      "season": "rabi",
+      "months": ["september", "october", "november", "december", "january", "february"],
+      "soil_types": ["loamy", "sandy loam", "well-drained"],
+      "growth_duration": "40-60 days",
+      "water_requirement": "moderate",
+      "common_pests": ["aphids", "leaf_miner"],
+      "common_diseases": ["damping_off", "downy_mildew", "leaf_spot"],
+      "fertilizer_schedule": {
+        "basal": ["DAP", "potash"],
+        "top_dressing": ["urea"]
+      },
+      "yield_per_acre": "50-80 quintals",
+      "tips": "Successive sowing every 15 days gives continuous harvest."
+    },
+    "carrot": {
+      "name": "Carrot",
+      "season": "rabi",
+      "months": ["august", "september", "october", "november"],
+      "soil_types": ["sandy loam", "loamy", "deep well-drained"],
+      "growth_duration": "80-100 days",
+      "water_requirement": "moderate",
+      "common_pests": ["aphids", "carrot_fly", "nematodes"],
+      "common_diseases": ["alternaria_leaf_blight", "soft_rot", "powdery_mildew"],
+      "fertilizer_schedule": {
+        "basal": ["DAP", "potash"],
+        "top_dressing": ["urea"]
+      },
+      "yield_per_acre": "80-150 quintals",
+      "tips": "Deep, loose soil gives long straight roots. Thin to 5 cm spacing."
+    },
+    "radish": {
+      "name": "Radish",
+      "season": "rabi",
+      "months": ["september", "october", "november", "december", "january"],
+      "soil_types": ["sandy loam", "loamy", "well-drained"],
+      "growth_duration": "25-60 days",
+      "water_requirement": "moderate",
+      "common_pests": ["aphids", "leaf_miner"],
+      "common_diseases": ["damping_off", "alternaria_blight", "white_rust"],
+      "fertilizer_schedule": {
+        "basal": ["DAP", "potash"],
+        "top_dressing": ["urea"]
+      },
+      "yield_per_acre": "80-120 quintals",
+      "tips": "Quick crop; harvest before roots become pithy."
+    },
+    "mango": {
+      "name": "Mango",
+      "season": "zaid",
+      "months": ["march", "april", "may", "june"],
+      "soil_types": ["loamy", "alluvial", "laterite"],
+      "growth_duration": "perennial",
+      "water_requirement": "low",
+      "common_pests": ["mango_hopper", "fruit_fly", "mealybug", "stem_borer"],
+      "common_diseases": ["anthracnose", "powdery_mildew", "malformation", "bacterial_canker"],
+      "fertilizer_schedule": {
+        "basal": ["NPK_10_10_10", "micronutrients"],
+        "top_dressing": ["urea"]
+      },
+      "yield_per_acre": "40-120 quintals",
+      "tips": "Pruning after harvest improves next year's flowering."
+    },
+    "banana": {
+      "name": "Banana",
+      "season": "kharif",
+      "months": ["june", "july", "august", "september", "october"],
+      "soil_types": ["loamy", "clay loam", "well-drained"],
+      "growth_duration": "330-365 days",
+      "water_requirement": "high",
+      "common_pests": ["banana_weevil", "aphids", "thrips", "nematodes"],
+      "common_diseases": ["panama_wilt", "sigatoka", "bunchy_top", "bract_mosaic"],
+      "fertilizer_schedule": {
+        "basal": ["DAP", "potash"],
+        "top_dressing": ["urea", "potash"]
+      },
+      "yield_per_acre": "150-300 quintals",
+      "tips": "Propping prevents toppling. Remove excess suckers, keep only one."
+    },
+    "watermelon": {
+      "name": "Watermelon",
+      "season": "zaid",
+      "months": ["february", "march", "april", "may", "june"],
+      "soil_types": ["sandy loam", "loamy", "well-drained"],
+      "growth_duration": "75-100 days",
+      "water_requirement": "moderate",
+      "common_pests": ["aphids", "red_pumpkin_beetle", "fruit_fly", "mites"],
+      "common_diseases": ["gummy_stem_blight", "anthracnose", "downy_mildew", "mosaic"],
+      "fertilizer_schedule": {
+        "basal": ["DAP", "potash"],
+        "top_dressing": ["urea"]
+      },
+      "yield_per_acre": "100-200 quintals",
+      "tips": "Grow on raised beds. Pollination by bees is essential for fruit set."
+    },
+    "papaya": {
+      "name": "Papaya",
+      "season": "zaid",
+      "months": ["february", "march", "april", "may"],
+      "soil_types": ["sandy loam", "loamy", "well-drained"],
+      "growth_duration": "180-240 days",
+      "water_requirement": "moderate",
+      "common_pests": ["papaya_mealybug", "aphids", "whitefly"],
+      "common_diseases": ["papaya_ringspot", "powdery_mildew", "root_rot", "anthracnose"],
+      "fertilizer_schedule": {
+        "basal": ["DAP", "potash"],
+        "top_dressing": ["urea"]
+      },
+      "yield_per_acre": "200-400 quintals",
+      "tips": "Papaya is sensitive to waterlogging. Ensure good drainage."
+    },
+    "grapes": {
+      "name": "Grapes",
+      "season": "rabi",
+      "months": ["january", "february", "march", "april"],
+      "soil_types": ["loamy", "clay loam", "well-drained"],
+      "growth_duration": "perennial",
+      "water_requirement": "moderate",
+      "common_pests": ["thrips", "mealybug", "leafhoppers"],
+      "common_diseases": ["downy_mildew", "powdery_mildew", "anthracnose", "botrytis"],
+      "fertilizer_schedule": {
+        "basal": ["DAP", "potash", "micronutrients"],
+        "top_dressing": ["urea"]
+      },
+      "yield_per_acre": "60-150 quintals",
+      "tips": "Pruning controls berry size and cluster weight."
+    },
+    "apple": {
+      "name": "Apple",
+      "season": "rabi",
+      "months": ["february", "march", "april", "may", "june", "july"],
+      "soil_types": ["loamy", "sandy loam", "well-drained"],
+      "growth_duration": "perennial",
+      "water_requirement": "moderate",
+      "common_pests": ["woolly_aphid", "codling_moth", "mites", "scale_insects"],
+      "common_diseases": ["scab", "powdery_mildew", "fire_blight", "canker"],
+      "fertilizer_schedule": {
+        "basal": ["DAP", "potash", "micronutrients"],
+        "top_dressing": ["urea"]
+      },
+      "yield_per_acre": "40-100 quintals",
+      "tips": "Chill hours requirement must be met for good flowering. Thinning improves fruit size."
+    },
+    "muskmelon": {
+      "name": "Muskmelon",
+      "season": "zaid",
+      "months": ["february", "march", "april", "may"],
+      "soil_types": ["sandy loam", "loamy", "well-drained"],
+      "growth_duration": "80-110 days",
+      "water_requirement": "moderate",
+      "common_pests": ["aphids", "red_pumpkin_beetle", "fruit_fly"],
+      "common_diseases": ["powdery_mildew", "downy_mildew", "mosaic", "anthracnose"],
+      "fertilizer_schedule": {
+        "basal": ["DAP", "potash"],
+        "top_dressing": ["urea"]
+      },
+      "yield_per_acre": "80-150 quintals",
+      "tips": "Fruit ripeness detected by sweet aroma and yellowing of skin."
+    }
+  },
+  "fertilizers": {
+    "urea": {
+      "name": "Urea",
+      "type": "chemical",
+      "nutrients": {"N": 46, "P": 0, "K": 0},
+      "suitable_crops": ["wheat", "rice", "maize", "cotton", "sugarcane", "vegetables"],
+      "application_timing": "top dressing after crop establishment",
+      "dosage": "50-100 kg/acre",
+      "usage": "Provides nitrogen for leaf and stem growth. Split application recommended.",
+      "caution": "Do not over-apply — causes lodging and attracts pests."
+    },
+    "DAP": {
+      "name": "DAP (Di-ammonium Phosphate)",
+      "type": "chemical",
+      "nutrients": {"N": 18, "P": 46, "K": 0},
+      "suitable_crops": ["all crops"],
+      "application_timing": "basal dose at sowing/transplanting",
+      "dosage": "25-50 kg/acre",
+      "usage": "Promotes root development and early plant growth.",
+      "caution": "Apply in soil, not on leaves. Mix properly into soil."
+    },
+    "potash": {
+      "name": "Muriate of Potash (MOP)",
+      "type": "chemical",
+      "nutrients": {"N": 0, "P": 0, "K": 60},
+      "suitable_crops": ["potato", "banana", "sugarcane", "fruits", "vegetables"],
+      "application_timing": "basal or split application",
+      "dosage": "25-50 kg/acre",
+      "usage": "Improves fruit quality, disease resistance, and water regulation.",
+      "caution": "Avoid excess — causes salt stress."
+    },
+    "NPK_10_10_10": {
+      "name": "NPK 10:10:10",
+      "type": "chemical",
+      "nutrients": {"N": 10, "P": 10, "K": 10},
+      "suitable_crops": ["vegetables", "fruits", "flowers"],
+      "application_timing": "basal or split",
+      "dosage": "50-100 kg/acre",
+      "usage": "Balanced nutrition for all-round growth.",
+      "caution": "Good for maintenance fertilization."
+    },
+    "NPK_20_20_0": {
+      "name": "NPK 20:20:0",
+      "type": "chemical",
+      "nutrients": {"N": 20, "P": 20, "K": 0},
+      "suitable_crops": ["cereals", "pulses", "oilseeds"],
+      "application_timing": "basal dose",
+      "dosage": "40-60 kg/acre",
+      "usage": "Good for nitrogen and phosphorus-deficient soils.",
+      "caution": "Add potash separately if needed."
+    },
+    "NPK_12_32_16": {
+      "name": "NPK 12:32:16",
+      "type": "chemical",
+      "nutrients": {"N": 12, "P": 32, "K": 16},
+      "suitable_crops": ["rice", "wheat", "maize", "vegetables"],
+      "application_timing": "basal dose",
+      "dosage": "40-75 kg/acre",
+      "usage": "Complex fertilizer with all three major nutrients.",
+      "caution": "Highly concentrated — use as per recommendations."
+    },
+    "sulfur": {
+      "name": "Sulfur / Gypsum",
+      "type": "chemical",
+      "nutrients": {"S": 90},
+      "suitable_crops": ["mustard", "groundnut", "onion", "garlic"],
+      "application_timing": "basal dose",
+      "dosage": "8-15 kg/acre (sulfur) or 40-50 kg/acre (gypsum)",
+      "usage": "Improves oil content in oilseeds, pungency in alliums, pod filling in groundnut.",
+      "caution": "Essential for mustard and groundnut — often deficient in Indian soils."
+    },
+    "zinc_sulfate": {
+      "name": "Zinc Sulfate",
+      "type": "micronutrient",
+      "nutrients": {"Zn": 21},
+      "suitable_crops": ["rice", "wheat", "maize"],
+      "application_timing": "basal or foliar spray",
+      "dosage": "10-25 kg/acre (soil) or 0.5% foliar spray",
+      "usage": "Corrects zinc deficiency — white streaks on rice leaves.",
+      "caution": "Most common micronutrient deficiency in Indian soils."
+    },
+    "compost": {
+      "name": "Compost",
+      "type": "organic",
+      "nutrients": {"N": 1.5, "P": 1.0, "K": 1.5},
+      "suitable_crops": ["all crops"],
+      "application_timing": "before sowing or transplanting",
+      "dosage": "2-4 tonnes/acre",
+      "usage": "Improves soil structure, water holding, and microbial activity.",
+      "caution": "Use well-decomposed compost only."
+    },
+    "vermicompost": {
+      "name": "Vermicompost",
+      "type": "organic",
+      "nutrients": {"N": 2.5, "P": 1.5, "K": 1.5},
+      "suitable_crops": ["vegetables", "fruits", "flowers"],
+      "application_timing": "at transplanting or basal application",
+      "dosage": "0.5-2 tonnes/acre",
+      "usage": "Rich in growth hormones and beneficial microorganisms.",
+      "caution": "Premium organic fertilizer; excellent for high-value crops."
+    },
+    "farmyard_manure": {
+      "name": "Farmyard Manure (FYM)",
+      "type": "organic",
+      "nutrients": {"N": 0.5, "P": 0.2, "K": 0.5},
+      "suitable_crops": ["all crops"],
+      "application_timing": "3-4 weeks before sowing",
+      "dosage": "4-8 tonnes/acre",
+      "usage": "Improves soil fertility and structure over long term.",
+      "caution": "Must be well-decomposed to avoid weed seeds and pathogens."
+    }
+  },
+  "pests": {
+    "aphids": {
+      "name": "Aphids (Mahu/Chhota Kira)",
+      "affected_crops": ["wheat", "mustard", "cotton", "tomato", "potato", "cabbage", "cauliflower", "all crops"],
+      "symptoms": [
+        "small green or black insects on leaves and stems",
+        "curled yellowing leaves",
+        "sticky honeydew substance on leaves",
+        "sooty mold growth",
+        "stunted plant growth"
+      ],
+      "damage_period": ["october", "november", "december", "january", "february"],
+      "treatment": {
+        "chemical": {
+          "name": "Imidacloprid 17.8% SL",
+          "dose": "100 ml per acre in 200 liters water",
+          "application": "foliar spray"
+        },
+        "chemical_alt": {
+          "name": "Thiamethoxam 25 WG",
+          "dose": "40 g per acre in 200 liters water",
+          "application": "foliar spray"
+        },
+        "organic": {
+          "name": "Neem oil (5%) or NSKE (5%)",
+          "dose": "500 ml neem oil + 5g soap per 10 liters water",
+          "application": "foliar spray"
+        }
+      },
+      "prevention": [
+        "Avoid excess nitrogen fertilizer",
+        "Release ladybird beetles (natural predators)",
+        "Yellow sticky traps for monitoring",
+        "Reflective mulch repels aphids",
+        "Remove heavily infested plant parts"
+      ]
+    },
+    "stem_borers": {
+      "name": "Stem Borers (Tana Borer)",
+      "affected_crops": ["rice", "maize", "sugarcane", "sorghum"],
+      "symptoms": [
+        "dead heart in vegetative stage",
+        "white ear in grain stage",
+        "borer entry holes on stem",
+        "frass (excreta) visible near holes",
+        "wilting of central shoot"
+      ],
+      "damage_period": ["june", "july", "august", "september"],
+      "treatment": {
+        "chemical": {
+          "name": "Chlorpyrifos 20 EC",
+          "dose": "500 ml per acre in 200 liters water",
+          "application": "foliar spray or soil application"
+        },
+        "chemical_alt": {
+          "name": "Carbofuran 3G (granules)",
+          "dose": "8-10 kg per acre",
+          "application": "apply in standing water / soil"
+        },
+        "organic": {
+          "name": "Trichogramma egg parasitoid cards",
+          "dose": "50,000 eggs per acre",
+          "application": "release in field 20-25 days after transplanting"
+        }
+      },
+      "prevention": [
+        "Remove stubble after harvest",
+        "Deep plowing in summer kills pupae",
+        "Use light traps to catch adult moths",
+        "Timely planting avoids peak pest period",
+        "Clip egg masses from leaves"
+      ]
+    },
+    "whitefly": {
+      "name": "Whitefly (Safed Makhi)",
+      "affected_crops": ["cotton", "tomato", "brinjal", "papaya", "cassava"],
+      "symptoms": [
+        "tiny white insects under leaves",
+        "yellowing and wilting of leaves",
+        "silvery appearance of leaves",
+        "honeydew and sooty mold",
+        "transmits leaf curl virus in cotton"
+      ],
+      "damage_period": ["june", "july", "august", "september", "october"],
+      "treatment": {
+        "chemical": {
+          "name": "Spiromesifen 22.9% SC",
+          "dose": "300 ml per acre in 200 liters water",
+          "application": "foliar spray"
+        },
+        "chemical_alt": {
+          "name": "Buprofezin 25 SC",
+          "dose": "200 ml per acre",
+          "application": "foliar spray targeting undersides of leaves"
+        },
+        "organic": {
+          "name": "Neem oil 5% or NSKE",
+          "dose": "500 ml per 10 liters water with soap",
+          "application": "spray under leaf surface"
+        }
+      },
+      "prevention": [
+        "Yellow sticky traps (10 per acre)",
+        "Install 50 mesh nets in nurseries",
+        "Remove weeds from field borders",
+        "Avoid planting near infected fields",
+        "Use reflective silver mulch"
+      ]
+    },
+    "armyworms": {
+      "name": "Fall Armyworm / Armyworm",
+      "affected_crops": ["maize", "wheat", "rice", "sorghum", "sugarcane"],
+      "symptoms": [
+        "ragged holes in leaves",
+        "scraped leaf surface",
+        "frass on leaves and in whorl",
+        "caterpillars hide in whorl during day",
+        "severe infestation can defoliate crop"
+      ],
+      "damage_period": ["june", "july", "august", "september"],
+      "treatment": {
+        "chemical": {
+          "name": "Spinetoram 11.7% SC",
+          "dose": "200 ml per acre",
+          "application": "spray into whorl"
+        },
+        "chemical_alt": {
+          "name": "Emamectin Benzoate 5 SG",
+          "dose": "80 g per acre",
+          "application": "foliar spray"
+        },
+        "organic": {
+          "name": "Beauveria bassiana (biological)",
+          "dose": "1 kg per acre",
+          "application": "spray into whorl in the evening"
+        }
+      },
+      "prevention": [
+        "Pheromone traps (5 per acre) for monitoring",
+        "Early detection and action is key",
+        "Birds are natural predators — use bird perches",
+        "Sand + lime mixture in whorl suffocates young larvae",
+        "Timely sowing reduces damage"
+      ]
+    },
+    "bollworm": {
+      "name": "Bollworm (Ghunda)",
+      "affected_crops": ["cotton", "tomato", "chickpea", "pigeon_pea"],
+      "symptoms": [
+        "holes in cotton bolls or tomato fruits",
+        "frass at entry holes",
+        "premature shedding of squares and bolls",
+        "caterpillar found inside fruit/boll",
+        "damaged squares dropping off"
+      ],
+      "damage_period": ["july", "august", "september", "october"],
+      "treatment": {
+        "chemical": {
+          "name": "Chlorantraniliprole 18.5% SC",
+          "dose": "60 ml per acre",
+          "application": "foliar spray at egg hatching stage"
+        },
+        "chemical_alt": {
+          "name": "Profenofos 50 EC",
+          "dose": "500 ml per acre",
+          "application": "foliar spray"
+        },
+        "organic": {
+          "name": "Bacillus thuringiensis (Bt) spray",
+          "dose": "1 kg per acre",
+          "application": "spray in evening when larvae are young"
+        }
+      },
+      "prevention": [
+        "Pheromone traps (5/acre) for pink bollworm monitoring",
+        "Use Bt cotton varieties",
+        "Destroy crop residues after harvest",
+        "Avoid continuous cotton cultivation",
+        "Light traps attract adult moths"
+      ]
+    },
+    "fruit_fly": {
+      "name": "Fruit Fly",
+      "affected_crops": ["watermelon", "muskmelon", "brinjal", "mango", "guava"],
+      "symptoms": [
+        "puncture marks on fruit surface",
+        "fruits rot prematurely",
+        "maggots found inside fruit",
+        "fruit drop before maturity",
+        "sour smell from damaged fruits"
+      ],
+      "damage_period": ["june", "july", "august", "september"],
+      "treatment": {
+        "chemical": {
+          "name": "Protein bait + Malathion spray",
+          "dose": "Protein hydrolysate 100ml + Malathion 50EC 50ml per 10L water",
+          "application": "spot spray on 1-2 leaves per plant, not on fruit"
+        },
+        "organic": {
+          "name": "Fruit fly lure (Cue-lure or Methyl eugenol) traps",
+          "dose": "10-15 traps per acre",
+          "application": "hang at crop canopy height"
+        }
+      },
+      "prevention": [
+        "Collect and destroy fallen fruits immediately",
+        "Use pheromone lure traps (Cue-lure for cucurbits)",
+        "Bag individual fruits with newspaper or cloth",
+        "Remove heavily infested fruits from field",
+        "Soil drenching before pupation"
+      ]
+    },
+    "mites": {
+      "name": "Spider Mites / Red Mites",
+      "affected_crops": ["brinjal", "cotton", "tomato", "beans", "papaya"],
+      "symptoms": [
+        "tiny dots/stippling on leaves",
+        "leaves turn bronze or silvery",
+        "fine webbing under leaves",
+        "leaf edges curl upward",
+        "severe infestation causes defoliation"
+      ],
+      "damage_period": ["april", "may", "june", "october", "november"],
+      "treatment": {
+        "chemical": {
+          "name": "Abamectin 1.9% EC",
+          "dose": "200 ml per acre",
+          "application": "foliar spray targeting underside of leaves"
+        },
+        "chemical_alt": {
+          "name": "Propargite 57 EC",
+          "dose": "400 ml per acre",
+          "application": "foliar spray"
+        },
+        "organic": {
+          "name": "Neem oil 3% + soap solution",
+          "dose": "30 ml neem oil + 5g soap per liter",
+          "application": "spray underside of leaves"
+        }
+      },
+      "prevention": [
+        "Avoid drought stress — mites thrive in hot dry conditions",
+        "Avoid excessive use of organophosphate pesticides",
+        "Predatory mites (Phytoseiidae) provide natural control",
+        "Avoid dusty field conditions",
+        "Water spray on underside of leaves reduces mites"
+      ]
+    },
+    "thrips": {
+      "name": "Thrips",
+      "affected_crops": ["onion", "garlic", "cotton", "chilli", "mango"],
+      "symptoms": [
+        "silver or bronze streaks on leaves",
+        "leaf tips curl upward",
+        "twisted and distorted growth",
+        "in onion: white silvery patches on leaves",
+        "flower damage in mango"
+      ],
+      "damage_period": ["october", "november", "december", "january"],
+      "treatment": {
+        "chemical": {
+          "name": "Spinosad 45 SC",
+          "dose": "75 ml per acre",
+          "application": "foliar spray"
+        },
+        "chemical_alt": {
+          "name": "Fipronil 5 SC",
+          "dose": "400 ml per acre",
+          "application": "foliar spray"
+        },
+        "organic": {
+          "name": "Blue sticky traps + neem oil spray",
+          "dose": "10 blue traps/acre + neem oil 3%",
+          "application": "monitoring + spray"
+        }
+      },
+      "prevention": [
+        "Blue sticky traps (10 per acre) for monitoring",
+        "Avoid over-irrigation in onion fields",
+        "Remove weeds which harbor thrips",
+        "Reflective mulch repels thrips",
+        "Avoid continuous monoculture"
+      ]
+    }
+  },
+  "diseases": {
+    "rust": {
+      "name": "Rust (Tikka / Rog)",
+      "type": "fungal",
+      "affected_crops": ["wheat", "mustard", "groundnut", "barley", "soybean", "lentil"],
+      "symptoms": [
+        "orange or yellowish pustules on leaves",
+        "brown powdery spots on leaf surface",
+        "yellowing and drying of leaves",
+        "reduced grain filling",
+        "pustules burst to release rust-colored spores"
+      ],
+      "treatment": {
+        "chemical": {
+          "name": "Propiconazole 25 EC",
+          "dose": "200 ml per acre in 200 liters water",
+          "application": "foliar spray at first sign of disease"
+        },
+        "chemical_alt": {
+          "name": "Tebuconazole 25.9 EC",
+          "dose": "200 ml per acre",
+          "application": "foliar spray"
+        },
+        "organic": {
+          "name": "Sulfur (wettable) 80 WP",
+          "dose": "500 g per acre",
+          "application": "foliar spray"
+        }
+      },
+      "prevention": [
+        "Use resistant varieties",
+        "Avoid late sowing",
+        "Seed treatment with fungicide",
+        "Remove alternate host plants (barberry for wheat rust)",
+        "Monitor crop regularly"
+      ]
+    },
+    "blight": {
+      "name": "Blight (Jhari Rog)",
+      "type": "fungal/bacterial",
+      "affected_crops": ["potato", "tomato", "rice", "wheat", "chickpea"],
+      "symptoms": [
+        "water-soaked dark spots on leaves",
+        "white cottony growth under leaves (late blight)",
+        "brown or black lesions on stem",
+        "rotting of tubers (in potato)",
+        "crop wilts rapidly in warm, wet conditions"
+      ],
+      "treatment": {
+        "chemical": {
+          "name": "Mancozeb 75 WP",
+          "dose": "500 g per acre in 200 liters water",
+          "application": "spray at 7-10 day intervals"
+        },
+        "chemical_alt": {
+          "name": "Metalaxyl + Mancozeb (Ridomil Gold)",
+          "dose": "400 g per acre",
+          "application": "foliar spray for late blight"
+        },
+        "organic": {
+          "name": "Copper oxychloride 50 WP",
+          "dose": "500 g per acre",
+          "application": "preventive spray before onset of disease"
+        }
+      },
+      "prevention": [
+        "Use certified disease-free seed",
+        "Crop rotation (minimum 3 years for potato blight)",
+        "Improve field drainage",
+        "Avoid overhead irrigation",
+        "Plant resistant varieties"
+      ]
+    },
+    "wilt": {
+      "name": "Wilt (Murjhana Rog)",
+      "type": "fungal/bacterial",
+      "affected_crops": ["cotton", "tomato", "banana", "chickpea", "pigeon_pea", "brinjal"],
+      "symptoms": [
+        "sudden wilting of entire plant or branches",
+        "brown discoloration in stem cross-section",
+        "yellowing and drooping of leaves",
+        "stunted plant growth",
+        "roots turn brown or black"
+      ],
+      "treatment": {
+        "chemical": {
+          "name": "Carbendazim 50 WP (soil drench)",
+          "dose": "1 g per liter — drench soil near roots",
+          "application": "soil drench at early symptoms"
+        },
+        "chemical_alt": {
+          "name": "Thiophanate methyl 70 WP",
+          "dose": "2 g per liter as soil drench",
+          "application": "drench at base of plant"
+        },
+        "organic": {
+          "name": "Trichoderma viride (biological)",
+          "dose": "2.5 kg per acre mixed with FYM",
+          "application": "soil application before sowing"
+        }
+      },
+      "prevention": [
+        "Use wilt-resistant varieties",
+        "Crop rotation with non-host crops",
+        "Trichoderma soil treatment before sowing",
+        "Avoid waterlogging and root damage",
+        "Remove and burn infected plants"
+      ]
+    },
+    "leaf_spot": {
+      "name": "Leaf Spot (Patti ka Daag)",
+      "type": "fungal",
+      "affected_crops": ["groundnut", "maize", "tomato", "brinjal", "potato", "rice"],
+      "symptoms": [
+        "brown or black circular spots on leaves",
+        "yellow halo around spots",
+        "spots enlarge and coalesce under wet conditions",
+        "premature leaf drop",
+        "reduced photosynthesis and yield"
+      ],
+      "treatment": {
+        "chemical": {
+          "name": "Chlorothalonil 75 WP",
+          "dose": "400 g per acre",
+          "application": "spray at 10-14 day intervals"
+        },
+        "chemical_alt": {
+          "name": "Iprodione 50 WP",
+          "dose": "300 g per acre",
+          "application": "foliar spray"
+        },
+        "organic": {
+          "name": "Bordeaux mixture (1%)",
+          "dose": "10g copper sulfate + 10g lime per liter",
+          "application": "preventive spray"
+        }
+      },
+      "prevention": [
+        "Remove infected leaves immediately",
+        "Avoid overhead irrigation",
+        "Ensure proper plant spacing for air circulation",
+        "Use disease-free certified seeds",
+        "Crop rotation"
+      ]
+    },
+    "powdery_mildew": {
+      "name": "Powdery Mildew (Safed Chhoond)",
+      "type": "fungal",
+      "affected_crops": ["wheat", "mustard", "barley", "peas", "cucurbits", "grapes"],
+      "symptoms": [
+        "white powdery coating on leaves, stems, flowers",
+        "affected parts turn yellow and wither",
+        "growth is stunted",
+        "more common in dry weather with high humidity nights",
+        "whitish patches especially on upper leaf surface"
+      ],
+      "treatment": {
+        "chemical": {
+          "name": "Tebuconazole 25.9 EC",
+          "dose": "200 ml per acre",
+          "application": "foliar spray"
+        },
+        "chemical_alt": {
+          "name": "Myclobutanil 10 WP",
+          "dose": "120 g per acre",
+          "application": "foliar spray"
+        },
+        "organic": {
+          "name": "Wettable sulfur 80 WP",
+          "dose": "500 g per acre",
+          "application": "spray in early morning or evening"
+        }
+      },
+      "prevention": [
+        "Plant resistant varieties",
+        "Avoid excessive nitrogen",
+        "Ensure proper spacing and ventilation",
+        "Remove infected parts",
+        "Potassium bicarbonate spray (organic)"
+      ]
+    },
+    "yellow_leaves": {
+      "name": "Yellowing of Leaves (Patti Peeli Hona)",
+      "type": "multiple causes",
+      "affected_crops": ["all crops"],
+      "symptoms": [
+        "leaves turn yellow from tips or edges",
+        "entire leaf yellowing",
+        "yellowing between leaf veins",
+        "pale green or yellowish-green leaves",
+        "stunted growth accompanying yellowing"
+      ],
+      "causes": [
+        "nitrogen deficiency",
+        "zinc deficiency",
+        "magnesium deficiency",
+        "sulfur deficiency",
+        "viral infection",
+        "waterlogging",
+        "root damage"
+      ],
+      "treatment": {
+        "nitrogen_deficiency": {
+          "name": "Urea spray or soil application",
+          "dose": "2% urea foliar spray (20 g per liter)",
+          "application": "foliar spray or soil application of urea 30 kg/acre"
+        },
+        "zinc_deficiency": {
+          "name": "Zinc Sulfate",
+          "dose": "0.5% foliar spray or 10-15 kg/acre soil",
+          "application": "spray or basal"
+        },
+        "magnesium_deficiency": {
+          "name": "Magnesium Sulfate (Epsom Salt)",
+          "dose": "1% spray — 10g per liter water",
+          "application": "foliar spray"
+        }
+      },
+      "prevention": [
+        "Balanced fertilizer application",
+        "Soil testing before sowing",
+        "Avoid waterlogging and ensure drainage",
+        "Use micronutrient mixture periodically",
+        "Organic matter improves nutrient availability"
+      ]
+    },
+    "leaf_curl": {
+      "name": "Leaf Curl (Virus Disease)",
+      "type": "viral",
+      "affected_crops": ["cotton", "tomato", "papaya", "chilli"],
+      "symptoms": [
+        "upward or downward curling of leaves",
+        "thickened and brittle leaves",
+        "yellow veins on leaf",
+        "stunted plant growth",
+        "no flower or fruit set"
+      ],
+      "treatment": {
+        "chemical": {
+          "name": "Control whitefly vector with Imidacloprid",
+          "dose": "Imidacloprid 17.8 SL — 100 ml per acre",
+          "application": "foliar spray to control whitefly vector"
+        },
+        "note": "No direct cure for virus — control the whitefly vector"
+      },
+      "prevention": [
+        "Use virus-resistant varieties",
+        "Control whitefly population with yellow sticky traps",
+        "Remove infected plants immediately",
+        "Reflective mulch repels whiteflies",
+        "Avoid planting near infected crops"
+      ]
+    },
+    "smut": {
+      "name": "Smut (Kand Rog)",
+      "type": "fungal",
+      "affected_crops": ["wheat", "barley", "maize", "sugarcane", "sorghum"],
+      "symptoms": [
+        "black powdery mass replacing grain or flower parts",
+        "in sugarcane: whip-like black structure emerges",
+        "deformed and sterile flowers",
+        "dark sooty spores on infected parts",
+        "reduced grain yield"
+      ],
+      "treatment": {
+        "chemical": {
+          "name": "Carboxin + Thiram (Vitavax Power)",
+          "dose": "2.5 g per kg seed",
+          "application": "seed treatment before sowing"
+        },
+        "organic": {
+          "name": "Hot water seed treatment",
+          "dose": "Soak in 52°C water for 10 minutes",
+          "application": "pre-sowing seed treatment"
+        }
+      },
+      "prevention": [
+        "Seed treatment is most effective prevention",
+        "Use certified disease-free seeds",
+        "Remove infected plants before spore release",
+        "Crop rotation",
+        "Use resistant varieties"
+      ]
+    }
+  },
+  "seasonal_calendar": {
+    "rabi": {
+      "name": "Rabi (Winter Crop)",
+      "sowing_months": ["october", "november"],
+      "harvest_months": ["march", "april"],
+      "crops": ["wheat", "mustard", "barley", "lentil", "chickpea", "potato", "onion", "garlic", "spinach", "carrot", "radish", "cauliflower", "cabbage"],
+      "weather": "Cool weather, low moisture, rely on stored water or irrigation",
+      "key_tips": [
+        "Sow wheat before 15 November for best yield",
+        "Apply 1st irrigation to wheat at crown root initiation (21 days after sowing)",
+        "Monitor mustard for aphids from December onwards",
+        "Potato needs protective fungicide spray for late blight in December-January"
+      ]
+    },
+    "kharif": {
+      "name": "Kharif (Monsoon Crop)",
+      "sowing_months": ["june", "july"],
+      "harvest_months": ["september", "october", "november"],
+      "crops": ["rice", "maize", "cotton", "soybean", "groundnut", "pigeon_pea", "sugarcane", "banana", "tomato", "brinjal"],
+      "weather": "Hot and humid, high rainfall",
+      "key_tips": [
+        "Transplant rice 20-25 days after nursery sowing",
+        "Monitor cotton for bollworm and whitefly weekly",
+        "Drain excess water from fields after heavy rains",
+        "Apply zinc sulfate in rice for correcting deficiency"
+      ]
+    },
+    "zaid": {
+      "name": "Zaid (Summer Crop)",
+      "sowing_months": ["february", "march"],
+      "harvest_months": ["may", "june"],
+      "crops": ["watermelon", "muskmelon", "cucumber", "pumpkin", "sunflower", "mango", "papaya"],
+      "weather": "Hot and dry, requires frequent irrigation",
+      "key_tips": [
+        "Grow cucurbits on raised beds for good drainage",
+        "Drip irrigation saves water in summer",
+        "Install fruit fly traps in mango orchards",
+        "Mulching conserves moisture and reduces irrigation frequency"
+      ]
+    }
+  }
+}
